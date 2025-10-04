@@ -1,8 +1,9 @@
 <?php
 
+use App\Http\Controllers\PostController;
 use Illuminate\Support\Facades\Route;
-use Inertia\Inertia;
 
-Route::get('/', function () {
-    return Inertia::render('welcome');
-})->name('home');
+Route::view('/', 'welcome')->name('home');
+Route::view('Contact', 'contact')->name('contact');
+Route::view('Blog', view: 'blog' )->name('blog');
+Route::view('About', 'about')->name('about');
